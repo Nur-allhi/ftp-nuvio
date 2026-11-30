@@ -1,0 +1,338 @@
+{
+  "meta": {
+    "id": "ctg-d7bda66ea51d",
+    "type": "series",
+    "name": "Severance (TV Series 2022-)",
+    "releaseInfo": "2022",
+    "description": "Picked from circleftp",
+    "poster": "http://new.circleftp.net:5000/uploads/efaee8de-75fb-490a-a0df-a5a6b996e9d2.jpeg",
+    "videos": [
+      {
+        "id": "ctg-d7bda66ea51d:1:1",
+        "title": "S01E01",
+        "season": 1,
+        "episode": 1,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp12.circleftp.net/FILE/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%201%201080p/Severance.S01E01.Good.News.About.Hell.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-TEPES.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "ctg-d7bda66ea51d:1:2",
+        "title": "S01E02",
+        "season": 1,
+        "episode": 2,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp12.circleftp.net/FILE/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%201%201080p/Severance.S01E02.Half.Loop.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-TEPES.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "ctg-d7bda66ea51d:1:3",
+        "title": "S01E03",
+        "season": 1,
+        "episode": 3,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp12.circleftp.net/FILE/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%201%201080p/Severance.S01E03.In.Perpetuity.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-TEPES.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "ctg-d7bda66ea51d:1:4",
+        "title": "S01E04",
+        "season": 1,
+        "episode": 4,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp12.circleftp.net/FILE/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%201%201080p/Severance.S01E04.The.You.You.Are.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-TEPES.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "ctg-d7bda66ea51d:1:5",
+        "title": "S01E05",
+        "season": 1,
+        "episode": 5,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp12.circleftp.net/FILE/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%201%201080p/Severance.S01E05.The.Grim.Barbarity.Of.Optics.and.Design.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-TEPES.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "ctg-d7bda66ea51d:1:6",
+        "title": "S01E06",
+        "season": 1,
+        "episode": 6,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp12.circleftp.net/FILE/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%201%201080p/Severance.S01E06.Hide.and.Seek.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-TEPES.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "ctg-d7bda66ea51d:1:7",
+        "title": "S01E07",
+        "season": 1,
+        "episode": 7,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp10.circleftp.net/FILE/File/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%201%201080p/Severance.S01E07.Defiant.Jazz.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-TEPES.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "ctg-d7bda66ea51d:1:8",
+        "title": "S01E08",
+        "season": 1,
+        "episode": 8,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp10.circleftp.net/FILE/File/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%201%201080p/Severance.S01E08.Whats.for.Dinner.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-TEPES.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "ctg-d7bda66ea51d:1:9",
+        "title": "S01E09",
+        "season": 1,
+        "episode": 9,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp10.circleftp.net/FILE/File/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%201%201080p/Severance.S01E09.The.We.We.Are.1080p.ATVP.WEB-DL.DDP5.1.Atmos.H.264-TEPES.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "ctg-d7bda66ea51d:2:1",
+        "title": "S02E01",
+        "season": 2,
+        "episode": 1,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp12.circleftp.net/FILE/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%202%201080p/Severance%20S02E01%201080p%20WEB-DL%20H264.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "ctg-d7bda66ea51d:2:2",
+        "title": "S02E02",
+        "season": 2,
+        "episode": 2,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp12.circleftp.net/FILE/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%202%201080p/Severance%20S02E02%201080p%20WEB-DL%20H264.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "ctg-d7bda66ea51d:2:3",
+        "title": "S02E03",
+        "season": 2,
+        "episode": 3,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp12.circleftp.net/FILE/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%202%201080p/Severance%20S02E03%201080p%20WEB-DL%20H264.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "ctg-d7bda66ea51d:2:4",
+        "title": "S02E04",
+        "season": 2,
+        "episode": 4,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp12.circleftp.net/FILE/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%202%201080p/Severance%20S02E04%201080p%20WEB-DL%20H264.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "ctg-d7bda66ea51d:2:5",
+        "title": "S02E05",
+        "season": 2,
+        "episode": 5,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp12.circleftp.net/FILE/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%202%201080p/Severance%20S02E05%201080p%20WEB-DL%20H264.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "ctg-d7bda66ea51d:2:6",
+        "title": "S02E06",
+        "season": 2,
+        "episode": 6,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp12.circleftp.net/FILE/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%202%201080p/Severance%20S02E06%201080p%20WEB-DL%20H264.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "ctg-d7bda66ea51d:2:7",
+        "title": "S02E07",
+        "season": 2,
+        "episode": 7,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp12.circleftp.net/FILE/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%202%201080p/Severance%20S02E07%201080p%20WEB-DL%20H264.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "ctg-d7bda66ea51d:2:8",
+        "title": "S02E08",
+        "season": 2,
+        "episode": 8,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp12.circleftp.net/FILE/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%202%201080p/Severance%20S02E08%201080p%20WEB-DL%20H264.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "ctg-d7bda66ea51d:2:9",
+        "title": "S02E09",
+        "season": 2,
+        "episode": 9,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp12.circleftp.net/FILE/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%202%201080p/Severance%20S02E09%201080p%20WEB-DL%20H264.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      },
+      {
+        "id": "ctg-d7bda66ea51d:2:10",
+        "title": "S02E10",
+        "season": 2,
+        "episode": 10,
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Direct",
+            "url": "http://ftp12.circleftp.net/FILE/English%20%26%20Foreign%20TV%20Series/Severance%20%28TV%20Series%202022-%29/Season%202%201080p/Severance%20S02E10%201080p%20WEB-DL%20H264.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      }
+    ],
+    "behaviorHints": {
+      "hasScheduledVideos": true
+    }
+  }
+}
