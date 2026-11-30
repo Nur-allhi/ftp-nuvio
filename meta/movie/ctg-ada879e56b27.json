@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "ctg-ada879e56b27",
+    "type": "movie",
+    "name": "Talvar (2015) 1080p BluRay Hindi x264",
+    "releaseInfo": "2015",
+    "description": "Picked from circleftp",
+    "poster": "http://new.circleftp.net:5000/uploads/0160eb80-c262-4970-8fad-ba57712db737.jpeg",
+    "videos": [
+      {
+        "id": "ctg-ada879e56b27",
+        "title": "Talvar (2015) 1080p BluRay Hindi x264",
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Talvar (2015) 1080p BluRay Hindi x264",
+            "url": "http://index1.circleftp.net/FILE/Hindi%20Movies/2015/Talvar%20%282015%29%201080p%20BluRay%20Hindi%20x264/Talvar%20%282015%29%201080p%20BluRay%20Hindi%20x264.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "ctg-ada879e56b27",
+      "hasScheduledVideos": false
+    }
+  }
+}

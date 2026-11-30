@@ -24,21 +24,81 @@
     "year": "2026"
   },
   {
-    "id": "ctg-e323a70d9176",
-    "type": "movie",
-    "name": "Iron Man",
-    "year": "2008"
-  },
-  {
-    "id": "ctg-aabf9629c74c",
-    "type": "movie",
-    "name": "The Incredible Hulk",
-    "year": "2008"
-  },
-  {
     "id": "ctg-b468959ce3a1",
     "type": "movie",
     "name": "Mousetrap",
     "year": null
+  },
+  {
+    "id": "ctg-2ea34efa00db",
+    "type": "movie",
+    "name": "Jeevan Ya Bheema Con",
+    "year": "2026"
+  },
+  {
+    "id": "ctg-8647a8458184",
+    "type": "movie",
+    "name": "Jailer 2",
+    "year": "2026"
+  },
+  {
+    "id": "ctg-ddff4222eebe",
+    "type": "movie",
+    "name": "Jungle (2017) 1080p BluRay Dual Audio",
+    "year": "2017"
+  },
+  {
+    "id": "ctg-0905350f6744",
+    "type": "movie",
+    "name": "The Law of Beasts",
+    "year": null
+  },
+  {
+    "id": "ctg-13f443c758d4",
+    "type": "series",
+    "name": "Carrie (TV Series 2026-) [Multi Audio] [Hin+Eng+Tam+Tel]",
+    "year": "2026"
+  },
+  {
+    "id": "ctg-0c6e87c916c2",
+    "type": "movie",
+    "name": "The Girl with the Dragon Tattoo (2011) 1080p BluRay Dual Audio",
+    "year": "2011"
+  },
+  {
+    "id": "ctg-ada879e56b27",
+    "type": "movie",
+    "name": "Talvar (2015) 1080p BluRay Hindi x264",
+    "year": "2015"
+  },
+  {
+    "id": "ctg-c7b2211d15b1",
+    "type": "movie",
+    "name": "All Is Lost (2013) 1080p BluRay [Dual Audio] [Hindi DDP2.0+English DTS5.1] ESubs x264",
+    "year": "2013"
+  },
+  {
+    "id": "ctg-98b33dee6d41",
+    "type": "movie",
+    "name": "Resident Evil (2026) 1080p WEB-DL Dual Audio",
+    "year": "2026"
+  },
+  {
+    "id": "ctg-0d858da164cf",
+    "type": "movie",
+    "name": "Mayday (2026) 1080p BluRay x264",
+    "year": "2026"
+  },
+  {
+    "id": "ctg-9bc76a0944c7",
+    "type": "movie",
+    "name": "Backrooms (2026) 1080p WEB-DL Dual Audio",
+    "year": "2026"
+  },
+  {
+    "id": "ctg-a9de44500480",
+    "type": "series",
+    "name": "The Scarecrow (TV Series 2026) [Dual Audio] [Hin+Kor]",
+    "year": "2026"
   }
 ]

@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "ctg-98b33dee6d41",
+    "type": "movie",
+    "name": "Resident Evil (2026) 1080p WEB-DL Dual Audio",
+    "releaseInfo": "2026",
+    "description": "Picked from circleftp",
+    "poster": "http://new.circleftp.net:5000/uploads/305bcd3d-cfdc-4974-ab31-4c963a54dd45.jpeg",
+    "videos": [
+      {
+        "id": "ctg-98b33dee6d41",
+        "title": "Resident Evil (2026) 1080p WEB-DL Dual Audio",
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Resident Evil (2026) 1080p WEB-DL Dual Audio",
+            "url": "http://index2.circleftp.net/FILE/English%20%26%20Foreign%20Dubbed%20Movies/2026/Resident%20Evil%20%282026%29%201080p%20WEB-DL%20%5BDual%20Audio%5D%20%5BHindi%2BEnglish%5D%20H265/Resident%20Evil%20%282026%29%201080p%20WEB-DL%20%5BDual%20Audio%5D%20%5BHindi%2BEnglish%5D%20H265.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "ctg-98b33dee6d41",
+      "hasScheduledVideos": false
+    }
+  }
+}

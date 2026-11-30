@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "ctg-8647a8458184",
+      "type": "movie",
+      "name": "Jailer 2",
+      "releaseInfo": "2026",
+      "poster": "https://image.tmdb.org/t/p/w500/upwdEyhhYZ7pT2hD535fr2MGfpx.jpg"
+    },
+    {
       "id": "ctg-90f7844b04f0",
       "type": "movie",
       "name": "Jailer 2 (2026) 1080p WEB-DL Dual Audio",

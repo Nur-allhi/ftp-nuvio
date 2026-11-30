@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "ctg-0905350f6744",
+    "type": "movie",
+    "name": "The Law of Beasts",
+    "releaseInfo": null,
+    "description": "Picked from ctg-movies",
+    "poster": "https://image.tmdb.org/t/p/w500/jnftYgGREN8IN1SgbYRdvHTUkJC.jpg",
+    "videos": [
+      {
+        "id": "ctg-0905350f6744",
+        "title": "The Law of Beasts",
+        "streams": []
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "ctg-0905350f6744",
+      "hasScheduledVideos": false
+    }
+  }
+}

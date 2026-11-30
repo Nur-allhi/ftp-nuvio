@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "ctg-ddff4222eebe",
+    "type": "movie",
+    "name": "Jungle (2017) 1080p BluRay Dual Audio",
+    "releaseInfo": "2017",
+    "description": "Picked from circleftp",
+    "poster": "http://new.circleftp.net:5000/uploads/0820b0ea-8173-4e49-9e56-3f9c3ec5a408.jpeg",
+    "videos": [
+      {
+        "id": "ctg-ddff4222eebe",
+        "title": "Jungle (2017) 1080p BluRay Dual Audio",
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Jungle (2017) 1080p BluRay Dual Audio",
+            "url": "http://index2.circleftp.net/FILE/English%20%26%20Foreign%20Dubbed%20Movies/2017/Jungle%20%282017%29%201080p%20BluRay%20%5BDual%20Audio%5D%20%5BHindi%2BEnglish%5D%20x264/Jungle%20%282017%29%201080p%20BluRay%20%5BDual%20Audio%5D%20%5BHindi%2BEnglish%5D%20x264.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "ctg-ddff4222eebe",
+      "hasScheduledVideos": false
+    }
+  }
+}

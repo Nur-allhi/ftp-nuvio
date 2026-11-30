@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "ctg-9bc76a0944c7",
+    "type": "movie",
+    "name": "Backrooms (2026) 1080p WEB-DL Dual Audio",
+    "releaseInfo": "2026",
+    "description": "Picked from circleftp",
+    "poster": "http://new.circleftp.net:5000/uploads/aa9c9776-1c12-4a59-9a53-a5ddcbf14645.jpeg",
+    "videos": [
+      {
+        "id": "ctg-9bc76a0944c7",
+        "title": "Backrooms (2026) 1080p WEB-DL Dual Audio",
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Backrooms (2026) 1080p WEB-DL Dual Audio",
+            "url": "http://index2.circleftp.net/FILE/English%20%26%20Foreign%20Dubbed%20Movies/2026/Backrooms%20%282026%29%201080p%20WEB-DL%20%5BDual%20Audio%5D%20%5BHindi%2BEnglish%5D%20x264/Backrooms%20%282026%29%201080p%20WEB-DL%20%5BDual%20Audio%5D%20%5BHindi%2BEnglish%5D%20x264.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "ctg-9bc76a0944c7",
+      "hasScheduledVideos": false
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "ctg-0d858da164cf",
+    "type": "movie",
+    "name": "Mayday (2026) 1080p BluRay x264",
+    "releaseInfo": "2026",
+    "description": "Picked from circleftp",
+    "poster": "http://new.circleftp.net:5000/uploads/a15fb230-23af-47fb-9c1a-fda6a87cf6c7.jpeg",
+    "videos": [
+      {
+        "id": "ctg-0d858da164cf",
+        "title": "Mayday (2026) 1080p BluRay x264",
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "Mayday (2026) 1080p BluRay x264",
+            "url": "http://index2.circleftp.net/FILE/English%20Movies/2026/Mayday%20%282026%29%201080p%20BluRay%20x264/Mayday%20%282026%29%201080p%20BluRay%20x264.mp4",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "ctg-0d858da164cf",
+      "hasScheduledVideos": false
+    }
+  }
+}

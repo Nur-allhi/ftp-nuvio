@@ -1,0 +1,72 @@
+{
+  "streams": [
+    {
+      "name": "Direct",
+      "title": "1080p WebRip · auto:serverB",
+      "url": "https://movie.ctgfun.com/disk4/South%20Indian%20Movies/Jailer-2%20(2026)%20Hindi%20Tamil%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d/Jailer-2%20(2026)%20Hindi%20Tamil%201080p%20WEBRip%20x264%20ESub%20%5bDDN%5d.mp4",
+      "subtitles": [
+        {
+          "url": "/uploads/subtitles/6af5073cb4d5b3035ef289f7/ext-ee330359e55a4219.vtt",
+          "lang": "Bengali"
+        },
+        {
+          "url": "/uploads/subtitles/6af5073cb4d5b3035ef289f7/ext-5a908b6887f21dbf.vtt",
+          "lang": "Tamil"
+        },
+        {
+          "url": "/uploads/subtitles/6af5073cb4d5b3035ef289f7/ext-cc9212b7e285ee89.vtt",
+          "lang": "English"
+        },
+        {
+          "url": "https://ftp.ctgfun.com/Indian/South%20Indian%20Movies/Jailer-2%20%282026%29%20Hindi%20Tamil%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Jailer-2%20%282026%29%20Hindi%20Tamil%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D.bn.srt",
+          "lang": "Bengali"
+        },
+        {
+          "url": "https://ftp.ctgfun.com/Indian/South%20Indian%20Movies/Jailer-2%20%282026%29%20Hindi%20Tamil%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Jailer-2%20%282026%29%20Hindi%20Tamil%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D.srt",
+          "lang": "Tamil"
+        },
+        {
+          "url": "https://ftp.ctgfun.com/Indian/South%20Indian%20Movies/Jailer-2%20%282026%29%20Hindi%20Tamil%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/.hls/Jailer-2%20%282026%29%20Hindi%20Tamil%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D.eng.vtt",
+          "lang": "English"
+        }
+      ],
+      "behaviorHints": {
+        "notWebReady": false
+      }
+    },
+    {
+      "name": "Direct",
+      "title": "720p WebRip · auto:serverA",
+      "url": "https://ftp.ctgfun.com/Indian/South%20Indian%20Movies/Jailer-2%20%282026%29%20Hindi%20Tamil%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Jailer-2%20%282026%29%20Hindi%20Tamil%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D.mp4",
+      "subtitles": [
+        {
+          "url": "/uploads/subtitles/6af5073cb4d5b3035ef289f7/ext-ee330359e55a4219.vtt",
+          "lang": "Bengali"
+        },
+        {
+          "url": "/uploads/subtitles/6af5073cb4d5b3035ef289f7/ext-5a908b6887f21dbf.vtt",
+          "lang": "Tamil"
+        },
+        {
+          "url": "/uploads/subtitles/6af5073cb4d5b3035ef289f7/ext-cc9212b7e285ee89.vtt",
+          "lang": "English"
+        },
+        {
+          "url": "https://ftp.ctgfun.com/Indian/South%20Indian%20Movies/Jailer-2%20%282026%29%20Hindi%20Tamil%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Jailer-2%20%282026%29%20Hindi%20Tamil%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D.bn.srt",
+          "lang": "Bengali"
+        },
+        {
+          "url": "https://ftp.ctgfun.com/Indian/South%20Indian%20Movies/Jailer-2%20%282026%29%20Hindi%20Tamil%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Jailer-2%20%282026%29%20Hindi%20Tamil%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D.srt",
+          "lang": "Tamil"
+        },
+        {
+          "url": "https://ftp.ctgfun.com/Indian/South%20Indian%20Movies/Jailer-2%20%282026%29%20Hindi%20Tamil%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/.hls/Jailer-2%20%282026%29%20Hindi%20Tamil%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D.eng.vtt",
+          "lang": "English"
+        }
+      ],
+      "behaviorHints": {
+        "notWebReady": false
+      }
+    }
+  ]
+}

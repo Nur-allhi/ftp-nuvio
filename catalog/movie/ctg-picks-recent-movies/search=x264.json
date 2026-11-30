@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "ctg-0d858da164cf",
+      "type": "movie",
+      "name": "Mayday (2026) 1080p BluRay x264",
+      "releaseInfo": "2026",
+      "poster": "http://new.circleftp.net:5000/uploads/a15fb230-23af-47fb-9c1a-fda6a87cf6c7.jpeg"
+    },
+    {
+      "id": "ctg-ada879e56b27",
+      "type": "movie",
+      "name": "Talvar (2015) 1080p BluRay Hindi x264",
+      "releaseInfo": "2015",
+      "poster": "http://new.circleftp.net:5000/uploads/0160eb80-c262-4970-8fad-ba57712db737.jpeg"
+    },
+    {
       "id": "ctg-85e40eb1beb5",
       "type": "movie",
       "name": "The Lost Bus (2025) 1080p WEBRip x264",

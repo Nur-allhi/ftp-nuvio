@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "id": "ctg-c7b2211d15b1",
+    "type": "movie",
+    "name": "All Is Lost (2013) 1080p BluRay [Dual Audio] [Hindi DDP2.0+English DTS5.1] ESubs x264",
+    "releaseInfo": "2013",
+    "description": "Picked from circleftp",
+    "poster": "http://new.circleftp.net:5000/uploads/55776d6c-8b29-411e-a00a-3065a564a2eb.jpeg",
+    "videos": [
+      {
+        "id": "ctg-c7b2211d15b1",
+        "title": "All Is Lost (2013) 1080p BluRay [Dual Audio] [Hindi DDP2.0+English DTS5.1] ESubs x264",
+        "streams": [
+          {
+            "name": "Direct",
+            "title": "All Is Lost (2013) 1080p BluRay [Dual Audio] [Hindi DDP2.0+English DTS5.1] ESubs x264",
+            "url": "http://index.circleftp.net/FILE/English%20%26%20Foreign%20Dubbed%20Movies/2013/All%20Is%20Lost%20%282013%29%201080p%20BluRay%20%5BDual%20Audio%5D%20%5BHindi%20DDP2.0%2BEnglish%20DTS5.1%5D%20ESubs%20x264/All%20Is%20Lost%20%282013%29%201080p%20BluRay%20%5BDual%20Audio%5D%20%5BHindi%20DDP2.0%2BEnglish%20DTS5.1%5D%20ESubs%20x264.mkv",
+            "subtitles": [],
+            "behaviorHints": {
+              "notWebReady": false
+            }
+          }
+        ]
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "ctg-c7b2211d15b1",
+      "hasScheduledVideos": false
+    }
+  }
+}
