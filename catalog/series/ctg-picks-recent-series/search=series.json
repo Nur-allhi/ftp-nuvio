@@ -1,6 +1,13 @@
 {
   "metas": [
     {
+      "id": "ctg-785b78d474f1",
+      "type": "series",
+      "name": "Panchayat (TV Series 2020-)",
+      "releaseInfo": "2020",
+      "poster": "http://new.circleftp.net:5000/uploads/7e73fad0-b58f-483f-ac74-05ceebb3035f.jpeg"
+    },
+    {
       "id": "ctg-d7bda66ea51d",
       "type": "series",
       "name": "Severance (TV Series 2022-)",

@@ -106,5 +106,11 @@
     "type": "series",
     "name": "Severance (TV Series 2022-)",
     "year": "2022"
+  },
+  {
+    "id": "ctg-785b78d474f1",
+    "type": "series",
+    "name": "Panchayat (TV Series 2020-)",
+    "year": "2020"
   }
 ]
