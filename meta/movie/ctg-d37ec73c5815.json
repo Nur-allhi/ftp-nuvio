@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "id": "ctg-d37ec73c5815",
+    "type": "movie",
+    "name": "Carrie",
+    "releaseInfo": null,
+    "description": "Picked from ctg-movies",
+    "poster": "https://image.tmdb.org/t/p/w500/eXjk4W4robXs7l1YXwaXMv4f2qb.jpg",
+    "videos": [
+      {
+        "id": "ctg-d37ec73c5815",
+        "title": "Carrie",
+        "streams": []
+      }
+    ],
+    "behaviorHints": {
+      "defaultVideoId": "ctg-d37ec73c5815",
+      "hasScheduledVideos": false
+    }
+  }
+}
