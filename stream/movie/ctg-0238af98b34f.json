@@ -1,0 +1,56 @@
+{
+  "streams": [
+    {
+      "name": "Direct",
+      "title": "1080p WebRip · auto:serverB",
+      "url": "https://data.ctgfun.com/disk10/disk10/MOVIES%201080p/HINDI/Nayyi%20Navelli%20%282026%29%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Nayyi%20Navelli%20%282026%29%20Hindi%201080p%20WEBRip%20x264%20ESub%20%5BDDN%5D.mp4",
+      "subtitles": [
+        {
+          "url": "/uploads/subtitles/6b1ba09c50b6fefa3f8a841f/ext-a21a0f07eb7a68bb.vtt",
+          "lang": "Hindi"
+        },
+        {
+          "url": "/uploads/subtitles/6b1ba09c50b6fefa3f8a841f/en-2.vtt",
+          "lang": "English"
+        },
+        {
+          "url": "https://ftp.ctgfun.com/Indian/Hindi%20Movies/Nayyi%20Navelli%20%282026%29%20Hindi%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Nayyi%20Navelli%20%282026%29%20Hindi%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D.srt",
+          "lang": "Hindi"
+        },
+        {
+          "url": "/uploads/subtitles/6b1ba09c50b6fefa3f8a8420/en-2.vtt",
+          "lang": "English"
+        }
+      ],
+      "behaviorHints": {
+        "notWebReady": false
+      }
+    },
+    {
+      "name": "Direct",
+      "title": "720p WebRip · auto:serverA",
+      "url": "https://ftp.ctgfun.com/Indian/Hindi%20Movies/Nayyi%20Navelli%20%282026%29%20Hindi%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Nayyi%20Navelli%20%282026%29%20Hindi%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D.mp4",
+      "subtitles": [
+        {
+          "url": "/uploads/subtitles/6b1ba09c50b6fefa3f8a841f/ext-a21a0f07eb7a68bb.vtt",
+          "lang": "Hindi"
+        },
+        {
+          "url": "/uploads/subtitles/6b1ba09c50b6fefa3f8a841f/en-2.vtt",
+          "lang": "English"
+        },
+        {
+          "url": "https://ftp.ctgfun.com/Indian/Hindi%20Movies/Nayyi%20Navelli%20%282026%29%20Hindi%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D/Nayyi%20Navelli%20%282026%29%20Hindi%20720p%20WEBRip%20x264%20ESub%20%5BDDN%5D.srt",
+          "lang": "Hindi"
+        },
+        {
+          "url": "/uploads/subtitles/6b1ba09c50b6fefa3f8a8420/en-2.vtt",
+          "lang": "English"
+        }
+      ],
+      "behaviorHints": {
+        "notWebReady": false
+      }
+    }
+  ]
+}
